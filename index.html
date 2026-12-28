@@ -62,16 +62,19 @@
       max-width: 54ch;
     }
 
-    .portrait {
+.portrait {
       margin: 0;
       width: 100%;
+    }
+
+    .portrait-frame {
       aspect-ratio: 4 / 5;
       overflow: hidden;
       border: 1px solid var(--rule);
       background: var(--frame-bg);
     }
 
-    .portrait img {
+    .portrait-frame img {
       display: block;
       width: 100%;
       height: 100%;
@@ -79,15 +82,13 @@
       object-position: 50% 20%;
     }
 
-    @media (max-width: 680px) {
-      .card {
-        grid-template-columns: 1fr;
-      }
-
-      .portrait {
-        order: -1;
-        width: 7.5rem;
-      }
+    .portrait figcaption {
+      margin-top: 0.45rem;
+      font-size: 0.68rem;
+      line-height: 1.4;
+      color: var(--muted);
+      text-align: right;
+    }
     }
   </style>
 </head>
