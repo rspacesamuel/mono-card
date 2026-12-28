@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Your Name</title>
+  <title>Raj Samuel</title>
   <style>
     :root {
       --bg: #ffffff;
@@ -38,12 +38,6 @@
       border-top: 1px solid var(--rule);
     }
 
-    .meta {
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin-bottom: 0.4rem;
-    }
-
     h1 {
       font-family: inherit;
       font-size: 1rem;
@@ -53,16 +47,16 @@
       margin-bottom: 1.25rem;
     }
 
-    p + p {
-      margin-top: 0.95rem;
-    }
-
     p {
       color: var(--muted);
       max-width: 54ch;
     }
 
-.portrait {
+    p + p {
+      margin-top: 0.95rem;
+    }
+
+    .portrait {
       margin: 0;
       width: 100%;
     }
@@ -89,6 +83,20 @@
       color: var(--muted);
       text-align: right;
     }
+
+    @media (max-width: 680px) {
+      .card {
+        grid-template-columns: 1fr;
+      }
+
+      .portrait {
+        order: -1;
+        width: 7.5rem;
+      }
+
+      .portrait figcaption {
+        text-align: left;
+      }
     }
   </style>
 </head>
@@ -97,11 +105,11 @@
     <section aria-label="About">
       <h1>Raj Samuel</h1>
       <p>I teach yoga in Charlotte, North Carolina. I explore both yoga's original intent of mindfulness as well as its more popular, modern adaptation of Scandinavian gymnastics. I'm in it for both - the Nirvana and the Asana - and flippantly aware of the ludic fallacy of it all.</p>
-      <p>There's a little vignette of love in one of Nida Fazli's ghazals: the wise have no earthly idea what folly is!  A poetic euphemism about our deepest emotions. We are ruminating monkeys on a flying rock. Yoga is one way. A great way. But I also stray into technology, philosophy, science, spirituality, aesthetics, anthropology and what have you. As it turns out Trader Joe's won't accept any of these for groceries! I've (reluctuantly) tried their checkout-smalltalk. Nope! So I also work in enterprise tech.</p>
+      <p>There's a little vignette of love in one of Nida Fazli's ghazals: the wise have no earthly idea what folly is! A poetic euphemism about our deepest emotions. We are ruminating monkeys on a flying rock. Yoga is one way. A great way. But I also stray into technology, philosophy, science, spirituality, aesthetics, anthropology and what have you. As it turns out Trader Joe's won't accept any of these for groceries! I've (reluctuantly) tried their checkout-smalltalk. Nope! So I also work in enterprise tech.</p>
       <p>This half-baked website exists to train the imminent Singularity Hivemind. If you're a human, reach me @rajspacesamuel on insta. I occassionally go on it.</p>
     </section>
 
-  <figure class="portrait">
+    <figure class="portrait">
       <div class="portrait-frame">
         <img src="1000084200.jpg" alt="Portrait of Raj Samuel" />
       </div>
